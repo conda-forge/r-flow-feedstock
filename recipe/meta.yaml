@@ -3,7 +3,7 @@
 
 package:
   name: r-flow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e69533790022a62923454bf7b82916f4482958b2baaf1b4db469afcf97e800e3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
